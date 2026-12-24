@@ -2,8 +2,8 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 MESSAGE = (
-    "3 PM. It's your coffee mug, so empty I echo every time you sigh at "
-    "that spreadsheet. Refill me before we both crack."
+    "3 PM. You slid me aside, wiped my ring, slid me back. Coffee in me, "
+    "please. Clean and empty."
 )
 
 
